@@ -1,0 +1,16 @@
+
+IPL MATCH OUTCOME PREDICTION - MODEL COMPARISON (REAL DATA)
+=============================================================
+
+Dataset: 1090 matches | Train: 872 | Test: 218
+
+Baseline (assume toss winner always wins):  51.38% accuracy
+Logistic Regression:                         54.59% accuracy
+Random Forest:                               56.88% accuracy
+
+Feature Importance (Random Forest):
+venue_enc               0.369595
+team1_enc               0.252327
+team2_enc               0.250625
+toss_winner_is_team1    0.070000
+toss_decision_enc       0.057453
